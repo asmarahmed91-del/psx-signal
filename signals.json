@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-18T16:28:03+00:00",
+ "updated": "2026-12-21T11:38:23+00:00",
  "count": 6,
  "items": [
   {
    "symbol": "OGDC",
    "signal": "ERROR",
-   "error": "403 Client Error: Forbidden for url: https://dps.psx.com.pk/timeseries/eod/OGDC"
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "symbol": "HBL",
    "signal": "ERROR",
-   "error": "403 Client Error: Forbidden for url: https://dps.psx.com.pk/timeseries/eod/HBL"
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "symbol": "LUCK",
    "signal": "ERROR",
-   "error": "403 Client Error: Forbidden for url: https://dps.psx.com.pk/timeseries/eod/LUCK"
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "symbol": "ENGRO",
    "signal": "ERROR",
-   "error": "403 Client Error: Forbidden for url: https://dps.psx.com.pk/timeseries/eod/ENGRO"
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "symbol": "PPL",
    "signal": "ERROR",
-   "error": "403 Client Error: Forbidden for url: https://dps.psx.com.pk/timeseries/eod/PPL"
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "symbol": "MCB",
    "signal": "ERROR",
-   "error": "403 Client Error: Forbidden for url: https://dps.psx.com.pk/timeseries/eod/MCB"
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   }
  ]
 }
